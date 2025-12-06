@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samirana Barik - Portfolio</title>
+    <link rel="stylesheet" href="protifoli.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- Theme Toggle -->
+<div id="theme-toggle"><i class="fas fa-moon"></i></div>
+
+<!-- Header -->
+<header class="fade-in">
+    <h1>Samirana Barik</h1>
+    <p>Java Full Stack Developer | Spring Boot • Hibernate • REST APIs • MySQL | ReactJS</p>
+    <a href="SamiranBarik_CV(1).pdf" class="btn" download>Download Resume</a>
+</header>
+
+<!-- Navigation -->
+<nav class="fade-in">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#screenshots">Screenshots</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <!-- About Section -->
+    <section id="about" class="fade-in">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate Java Full Stack Developer skilled in building scalable backend systems,
+            REST APIs, and responsive frontend interfaces. I enjoy solving real-world problems using
+            clean and efficient code.
+        </p>
+        <p>
+            Developed an IEEE-recognized ML project — Fingerprint-Based Blood Group Detection
+            using Python, TensorFlow, and OpenCV.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="fade-in">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <div class="card"><h3><i class="fab fa-java"></i> Programming</h3><p>Java, Python, JavaScript, SQL</p></div>
+            <div class="card"><h3><i class="fas fa-server"></i> Backend</h3><p>Spring Boot, Hibernate, JDBC, Servlets, JSP</p></div>
+            <div class="card"><h3><i class="fab fa-html5"></i> Frontend</h3><p>HTML, CSS, JavaScript, ReactJS, Bootstrap</p></div>
+            <div class="card"><h3><i class="fas fa-database"></i> Database</h3><p>MySQL, Oracle, MongoDB</p></div>
+            <div class="card"><h3><i class="fas fa-tools"></i> Tools</h3><p>Git, GitHub, IntelliJ, Eclipse, VS Code</p></div>
+            <div class="card"><h3><i class="fas fa-robot"></i> ML Tools</h3><p>OpenCV, TensorFlow, Flask</p></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="fade-in">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <div class="card">
+                <h3>Fingerprint-Based Blood Group Detection</h3>
+                <p>Python, TensorFlow, OpenCV & Flask. Designed CNN model and preprocessing pipeline.</p>
+                <a href="https://ieeexplore.ieee.org/document/11156510" class="btn">View Project</a>
+            </div>
+            <div class="card">
+                <h3>Note Taker Web Application</h3>
+                <p>Java, JSP, Servlets, Hibernate & MySQL CRUD application with responsive UI.</p>
+                <a href="http://localhost:8080/NoteTracker/" class="btn">View Project</a>
+            </div>
+            <div class="card">
+                <h3>Weather Forecast Web App</h3>
+                <p>JavaScript, HTML, CSS & Weather API providing real-time weather updates.</p>
+                <a href="https://samiranbarik.github.io/Weather-Forecast-Web-Application-New-/" class="btn">View Project</a>
+            </div>
+            <div class="card">
+                <h3>Hospital Management System</h3>
+                <p>Hospital Management System using JDBC to manage patient records, appointments, medical history, and doctor functionalities such as scheduling appointments.</p>
+                <a href="#" class="btn">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section id="screenshots" class="fade-in">
+        <h2>Project Screenshots</h2>
+        <div class="screenshots">
+            <img src="img/project1.png" alt="Project 1 Screenshot" onclick="openModal(this)">
+            <img src="img/project2.png" alt="Project 2 Screenshot" onclick="openModal(this)">
+            <img src="img/project3.png" alt="Project 3 Screenshot" onclick="openModal(this)">
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="fade-in">
+        <h2>Education</h2>
+        <div class="card">
+            <h3>MCA — SOA University</h3>
+            <p>CGPA: 8.07 | Graduated: 2025</p>
+        </div>
+        <div class="card">
+            <h3>B.Sc Computer Science — Utkal University</h3>
+            <p>CGPA: 8.75 | Graduated: 2023</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="fade-in">
+        <h2>Contact</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p>Email: <a href="mailto:samiranbarik100@gmail.com">samiranbarik100@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/samiranabarik" target="_blank">linkedin.com/in/samiranabarik</a></p>
+        <p>GitHub: <a href="https://github.com/SamiranBarik" target="_blank">github.com/SamiranBarik</a></p>
+        <p>Phone: <i class="fa fa-phone" aria-hidden="true"></i>+91 6371261188</p>
+    </section>
+
+</div>
+
+<!-- Footer -->
+<footer class="fade-in">
+    <p>© 2025 Samirana Barik. All Rights Reserved.</p>
+</footer>
+
+<!-- Modal for Screenshots -->
+<div id="modal" onclick="closeModal()">
+    <span id="close">&times;</span>
+    <img id="modal-img" src="">
+</div>
+
+<script src="samiranjs.js"></script>
+</body>
+</html>
